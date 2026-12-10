@@ -45,4 +45,4 @@ Usei o Claude como guia, no qual eu descrevi como queria o funcionamento do proj
 
 ## Próximos passos
 
-Penso em melhor a interface para ficar ainda mais amigável e confortável ao usuário no futuro, e também em adicionar a possibilidade de escolher quantas notas uma cadeira X vai ter, quanto é necessário para passar na cadeira. E uma seção para listar e guardar os conteúdos já vistos e os conteúdos que serão vistos.
+Penso em melhorar a interface para ficar mais amigável e confortável ao usuário no futuro, e também em adicionar a possibilidade de escolher quantas notas uma cadeira X vai ter, e quanto é necessário para passar na cadeira. Também imagino a possibilidade de uma seção para listar e guardar os conteúdos já vistos e os conteúdos que serão vistos.
